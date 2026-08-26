@@ -1,2 +1,0 @@
-org.openmrs.contrib.keycloak.smart.auth.token.SmartPatientSelectionActionTokenHandler
-org.openmrs.contrib.keycloak.smart.auth.token.SmartLaunchAccessActionTokenHandler
